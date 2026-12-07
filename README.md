@@ -7,7 +7,7 @@ Before opening a new issue please read the [Known Issues](./README.md#Known-Issu
 
 ## Known Issues
 
-### Qt version mismatch causing `PySide6.QtGui` import failiure
+### Qt version mismatch causing `PySide6.QtGui` import failure
 
 The most common reason why users are tempted to open a new issue is the [Qt](https://www.qt.io/) patch version
 changing in `org.kde.Platform`, and downstream flatpaks not catching up with this change.
